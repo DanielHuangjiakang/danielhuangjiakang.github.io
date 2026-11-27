@@ -26,7 +26,7 @@ author:
   avatar: "jiakanghuang.jpg"
   name: "Jiakang Huang"
   pronouns: # example: "she/her"
-  bio: "CS student at UBC; visiting researcher at UCLA BigML. Data selection, model merging, and ML compilers."
+  bio: "CS student at UBC; visiting researcher at UCLA BigML. Efficient LLM post-training: data selection, model merging, and ML systems."
   location: "Vancouver, BC"
   employer: "UBC"
   uri: # URL

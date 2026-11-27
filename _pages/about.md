@@ -16,22 +16,24 @@ redirect_from:
       I am <strong>Jiakang (Daniel) Huang</strong>, a final-year B.Sc. student in <strong>Computer Science</strong> at the
       <strong>University of British&nbsp;Columbia</strong>. I am currently a visiting researcher in the
       <strong><a href="https://baharanm.github.io/bigml/">BigML Lab</a></strong> at <strong>UCLA</strong>, advised by Prof. Baharan Mirzasoleiman,
-      and previously worked as a research assistant at the <strong>University of&nbsp;Toronto</strong>.
+      and previously worked as a research assistant at the <strong>University of&nbsp;Toronto</strong>. I also spent 16 months as a
+      software engineering co-op on distributed databases in industry.
     </p>
     <p>
-      I believe that as models grow, what matters shifts from how much we spend to where we spend it. Every training run has a fixed
-      budget of data, compute, and parameters, and we mostly spread it evenly, but the return is uneven. I am interested in finding
-      where that budget matters with a measurable signal, drawing on <strong>data selection</strong>, <strong>model merging</strong>,
-      <strong>optimization</strong>, and <strong>ML compilers</strong>.
+      My research focuses on making LLM post-training efficient at two levels: <strong>deciding where a fixed compute budget goes</strong>
+      and <strong>making each step faster</strong>. Every training run has a fixed budget of data, compute, and parameters, and the return
+      on it is uneven. I look for cheap, measurable signals that show where the budget matters, drawing on <strong>data selection</strong>
+      and <strong>model merging</strong>, and I build ML systems, such as <strong>learned compilers</strong> and
+      <strong>efficient optimizers</strong>, that make each step cheaper.
     </p>
     <p>
-      At UCLA I work on <strong>teacher selection for LLM post-training</strong>: using cheap, student-aware signals to pick the right
-      teacher model for reasoning SFT before generating data with every teacher, and extending this kind of data curation to agentic
-      trajectories. I am applying to PhD programs for Fall&nbsp;2027.
+      At UCLA I work on <strong>model-aware data selection for LLM post-training</strong>: benchmarking cheap, model-aware signals for
+      choosing reasoning SFT data, and extending this kind of curation to agentic trajectories. I am applying to PhD programs for Fall&nbsp;2027.
     </p>
     <p>
-      Beyond research, I co-founded <strong><a href="https://imarkai.com/">iMark</a></strong>, an AI bookmark assistant built on
-      retrieval-augmented generation. Outside of work, I enjoy basketball and CS:GO.
+      Beyond research, I enjoy building tools that help people work more efficiently, such as
+      <strong><a href="https://opentikz.org/">OpenTikZ</a></strong>, <strong><a href="https://imarkai.com/">iMarkAi</a></strong>, and
+      <strong><a href="https://www.ubccampusexplorer.com/">UBC Campus Explorer</a></strong>. In my free time, I play basketball and Counter-Strike.
     </p>
     <div class="home-tag-list">
       <span class="home-tag">Data Selection</span>
@@ -50,7 +52,7 @@ redirect_from:
       <li class="news-item news-item--highlight">
         <span class="news-item__date">Sep. 2026</span>
         <span class="news-item__text">
-          My first-authored paper <a href="/publication/2026-09-30-hr-merge"><strong>HR-Merge: Model Merging with Headroom-Weighted Residual Refinement</strong></a>
+          My co-first-authored paper <a href="/publication/2026-09-30-hr-merge"><strong>HR-Merge: Model Merging with Headroom-Weighted Residual Refinement</strong></a>
           has been <strong>accepted to the NeurIPS 2026 NeuralArtifacts Workshop</strong> (poster).
         </span>
       </li>
@@ -109,7 +111,7 @@ redirect_from:
 <a id="experience"></a>
 
   <section class="home-section">
-    <h2 class="home-section__title"><i class="fas fa-briefcase" aria-hidden="true"></i>Experience</h2>
+    <h2 class="home-section__title"><i class="fas fa-briefcase" aria-hidden="true"></i>Research &amp; Teaching Experience</h2>
 
     <div class="home-card">
       <div class="home-card__body">
@@ -212,8 +214,8 @@ redirect_from:
             <span class="pub-card__year">2025</span>
           </span>
         </div>
-        <h3 class="pub-card__title"><a href="https://imarkai.com/" target="_blank" rel="noopener">iMark</a></h3>
-        <a class="pub-card__image-link" href="https://imarkai.com/" target="_blank" rel="noopener"><img class="pub-card__image" src="/images/project-imark.gif" alt="iMark demo" loading="lazy"></a>
+        <h3 class="pub-card__title"><a href="https://imarkai.com/" target="_blank" rel="noopener">iMarkAi</a></h3>
+        <a class="pub-card__image-link" href="https://imarkai.com/" target="_blank" rel="noopener"><img class="pub-card__image" src="/images/project-imark.gif" alt="iMarkAi demo" loading="lazy"></a>
         <p class="pub-card__abstract">Co-founder &amp; AI Technical Lead. An agentic bookmark assistant with semantic search and web interactions, shipped as a Chrome extension with 100+ users. Built on retrieval-augmented generation (Pinecone + Gemini), with Stripe and Supabase.</p>
       </article>
 
