@@ -33,7 +33,7 @@ redirect_from:
     <p>
       Beyond research, I enjoy building tools that help people work more efficiently, such as
       <strong><a href="https://opentikz.org/">OpenTikZ</a></strong>, <strong><a href="https://imarkai.com/">iMarkAi</a></strong>, and
-      <strong><a href="https://www.ubccampusexplorer.com/">UBC Campus Explorer</a></strong>. In my free time, I play basketball and <a href="https://csstats.gg/player/76561198986534165">Counter-Strike</a> (2,326.5 hours played).
+      <strong><a href="https://www.ubccampusexplorer.com/">UBC Campus Explorer</a></strong>. In my free time, I play basketball and <a href="https://csstats.gg/player/76561198986534165">Counter-Strike</a> (2,326 hours played).
     </p>
     <div class="home-tag-list">
       <span class="home-tag">Data Selection</span>
