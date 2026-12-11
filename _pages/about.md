@@ -50,23 +50,16 @@ redirect_from:
     <h2 class="home-section__title"><i class="fas fa-bullhorn" aria-hidden="true"></i>News</h2>
     <ul class="news-list">
       <li class="news-item news-item--highlight">
+        <span class="news-item__date">Dec. 2026</span>
+        <span class="news-item__text">
+          I&rsquo;ll be co-organizing the <strong>ICLR 2027</strong> workshop <strong>Data Problems for Recursive Self-Improvement (Data-RSI)</strong>.
+        </span>
+      </li>
+      <li class="news-item news-item--highlight">
         <span class="news-item__date">Sep. 2026</span>
         <span class="news-item__text">
           My co-first-authored paper <a href="/publication/2026-09-30-hr-merge"><strong>HR-Merge: Model Merging with Headroom-Weighted Residual Refinement</strong></a>
           has been <strong>accepted to the NeurIPS 2026 NeuralArtifacts Workshop</strong> (poster).
-        </span>
-      </li>
-      <li class="news-item news-item--highlight">
-        <span class="news-item__date">Aug. 2026</span>
-        <span class="news-item__text">
-          Our paper <a href="/publication/2026-03-10-syntactic-prediction-through-reinforcement-learning"><strong>Syntax-R1: Syntactic Prediction through Reinforcement Learning</strong></a>
-          has been <strong>accepted to EMNLP 2026 (Main Conference)</strong> &mdash; my first paper! &#127881;
-        </span>
-      </li>
-      <li class="news-item">
-        <span class="news-item__date">Jun. 2026</span>
-        <span class="news-item__text">
-          Joined Prof. Baharan Mirzasoleiman's <strong>BigML Lab at UCLA</strong> as a visiting researcher.
         </span>
       </li>
     </ul>
