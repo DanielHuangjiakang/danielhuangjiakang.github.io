@@ -52,7 +52,7 @@ redirect_from:
       <li class="news-item news-item--highlight">
         <span class="news-item__date">Dec. 2026</span>
         <span class="news-item__text">
-          Our workshop proposal <strong>Data Problems for Recursive Self-Improvement (Data-RSI)</strong> has been <strong>accepted at ICLR 2027</strong>! Excited to be part of the organizing team.
+          Our workshop proposal <a href="https://data-rsi.github.io/" target="_blank" rel="noopener"><strong>Data Problems for Recursive Self-Improvement (Data-RSI)</strong></a> has been <strong>accepted at ICLR 2027</strong>! Excited to be part of the organizing team.
         </span>
       </li>
       <li class="news-item news-item--highlight">
